@@ -1,0 +1,74 @@
+:root {
+  font-family: 'Inter', 'PingFang SC', 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f3f6ff;
+  background-color: #101522;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0d111a;
+  color: #e5e9f5;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #0d111a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+}
+
+#app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #111c33 100%);
+}
+
+.sql-textarea {
+  width: 100%;
+  min-height: 220px;
+  background: #0b1b30;
+  border: 1px solid #1e2f4a;
+  border-radius: 10px;
+  padding: 16px;
+  color: #e2ecff;
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.sql-textarea:focus {
+  outline: none;
+  border-color: #2f6bff;
+  box-shadow: 0 0 0 2px rgb(47 107 255 / 25%);
+}
+
+.result-surface {
+  background: rgba(7, 12, 22, 0.9);
+  border: 1px solid #1f2f47;
+  border-radius: 12px;
+  padding: 16px;
+  white-space: pre-wrap;
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+  color: #b7cffb;
+}
